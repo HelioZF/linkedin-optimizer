@@ -1,0 +1,29 @@
+{
+  "name": "linkedin-optmizer",
+  "version": "1.0.0",
+  "description": "LinkedIn profile optimizer powered by Playwright + Claude",
+  "main": "dist/index.js",
+  "scripts": {
+    "scrape": "tsx src/index.ts scrape",
+    "build": "tsc"
+  },
+  "keywords": [
+    "linkedin",
+    "profile",
+    "optimizer",
+    "ai",
+    "claude"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
